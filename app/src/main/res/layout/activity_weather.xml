@@ -1,0 +1,53 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:id="@+id/tvWeatherTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Weather Information"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1E293B"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/tvCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="City: Balikesir"
+        android:textSize="20sp"
+        android:textColor="#334155"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvTemperature"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Temperature: Loading..."
+        android:textSize="20sp"
+        android:textColor="#334155"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvWind"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wind Speed: Loading..."
+        android:textSize="20sp"
+        android:textColor="#334155"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnRefreshWeather"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Refresh Weather"
+        android:textSize="16sp" />
+
+</LinearLayout>
